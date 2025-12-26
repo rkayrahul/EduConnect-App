@@ -16,7 +16,10 @@ The app allows students to receive academic notices, study materials and importa
 - XML UI Design
 
 ## Screenshots
-(Add screenshots here later)
+![WhatsApp Image 2025-12-22 at 7 48 27 PM](https://github.com/user-attachments/assets/88f78476-9b06-4586-beeb-f4b447c14826)
+![WhatsApp Image 2025-12-22 at 7 48 28 PM](https://github.com/user-attachments/assets/f789cdc9-6a1f-43fb-bdc0-bcb1150c3ac9)
+
+
 
 ---
 
